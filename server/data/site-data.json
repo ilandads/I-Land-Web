@@ -1,0 +1,105 @@
+{
+  "settings": {
+    "companyName": "I Land Advertising",
+    "tagline": "All types of advertising solutions.",
+    "email": "info@ilandads.lk",
+    "phone": "+94 00 000 0000",
+    "aboutTitle": "Creative ideas.\nMeaningful impact.",
+    "aboutIntro": "We are a creative advertising team helping brands make a clear, memorable impression.",
+    "vision": "To help ambitious brands become impossible to ignore through meaningful, memorable communication.",
+    "mission": "To turn ideas into thoughtful advertising solutions that connect businesses with the people they want to reach.",
+    "facebook": "https://www.facebook.com/ilandad",
+    "youtube": "https://www.youtube.com/@ILandAdvertising",
+    "tiktok": "https://www.tiktok.com/@ilandadvertising",
+    "instagram": "https://www.instagram.com/iland_advertising"
+  },
+  "services": [
+    {
+      "id": "outdoor",
+      "number": "01",
+      "title": "Outdoor & signage",
+      "description": "Billboards, shop fronts, vehicle graphics and striking signage that gets your brand seen.",
+      "published": true
+    },
+    {
+      "id": "brand",
+      "number": "02",
+      "title": "Brand experiences",
+      "description": "Campaign concepts, activations and visuals designed to turn attention into affinity.",
+      "published": true
+    },
+    {
+      "id": "digital",
+      "number": "03",
+      "title": "Digital presence",
+      "description": "Social content, web campaigns and performance creative that keeps your brand moving.",
+      "published": true
+    },
+    {
+      "id": "print",
+      "number": "04",
+      "title": "Print & production",
+      "description": "From packaging to collateral, every detail crafted to look considered in the real world.",
+      "published": true
+    },
+    {
+      "id": "1788948680609-b0xgl",
+      "number": "05",
+      "title": "1",
+      "description": "2",
+      "published": true
+    }
+  ],
+  "projects": [
+    {
+      "id": "1788941330273-lzbvt",
+      "name": "nsak",
+      "category": "knwsd",
+      "label": "skndslkna",
+      "mark": "K",
+      "color": "#485693",
+      "textColor": "#ffffff",
+      "status": "Published"
+    },
+    {
+      "id": "nova",
+      "name": "NOVA / CITY LIGHT",
+      "category": "Outdoor campaign",
+      "label": "BRIGHTER / BOLDER",
+      "mark": "N",
+      "color": "#ffba24",
+      "textColor": "#29277d",
+      "status": "Published"
+    },
+    {
+      "id": "rooted",
+      "name": "ROOTED / ORGANICS",
+      "category": "Brand identity",
+      "label": "GROWN WITH CARE",
+      "mark": "R",
+      "color": "#a8c5a1",
+      "textColor": "#16422a",
+      "status": "Published"
+    },
+    {
+      "id": "horizon",
+      "name": "HORIZON / LAUNCH",
+      "category": "Integrated campaign",
+      "label": "SEE WHAT’S NEXT",
+      "mark": "H",
+      "color": "#ee574e",
+      "textColor": "#fff7e7",
+      "status": "Published"
+    }
+  ],
+  "enquiries": [
+    {
+      "id": "1788942081247-wjtc6",
+      "name": "Test",
+      "email": "tesr@email.com",
+      "message": "This is a testing",
+      "status": "Archived",
+      "createdAt": "2026-09-09T08:21:21.247Z"
+    }
+  ]
+}

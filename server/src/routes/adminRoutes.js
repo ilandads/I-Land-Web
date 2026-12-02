@@ -1,0 +1,18 @@
+import { Router } from "express";
+import * as admin from "../controllers/adminController.js";
+import { loginAdmin, requireAdmin } from "../middleware/adminAuth.js";
+const router = Router();
+router.post("/login", loginAdmin);
+router.use(requireAdmin);
+router.get("/dashboard", admin.getDashboard);
+router.put("/settings", admin.updateSettings);
+router.route("/services").post(admin.createService);
+router.route("/services/:id").put(admin.updateService).delete(admin.deleteService);
+router.put("/projects/order", admin.reorderProjects);
+router.route("/projects").post(admin.createProject);
+router.route("/projects/:id").put(admin.updateProject).delete(admin.deleteProject);
+router.put("/clients/order", admin.reorderClients);
+router.route("/clients").post(admin.createClient);
+router.route("/clients/:id").put(admin.updateClient).delete(admin.deleteClient);
+router.patch("/enquiries/:id", admin.updateEnquiry);
+export default router;

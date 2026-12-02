@@ -1,0 +1,3 @@
+export default function Editor({ title, fields, initial = {}, submit, onSubmit }) {
+  return <form className="editor-card" onSubmit={(event) => { event.preventDefault(); onSubmit(Object.fromEntries(new FormData(event.currentTarget))); event.currentTarget.reset(); }}><h2>{title}</h2><div className="editor-fields">{fields.map(([name, label, kind]) => <label key={name}>{label}{kind === "textarea" ? <textarea name={name} defaultValue={initial[name]} required rows="3" /> : <input name={name} type={kind === "color" ? "color" : "text"} defaultValue={initial[name] || (kind === "color" ? "#263a94" : "")} required={name === "name" || name === "title"} />}</label>)}</div><button className="talk" type="submit">{submit} <span>↗</span></button></form>;
+}
