@@ -241,6 +241,7 @@ function ServiceDetail({ service, close }) {
             className="service-detail-image"
             src={service.image}
             alt={service.title}
+            loading="lazy"
           />
         )}
         <div className="service-detail-title">
@@ -440,7 +441,7 @@ function ProjectDetail({ project, close }) {
           }
         >
           {images[0] ? (
-            <img src={images[0]} alt={project.name} />
+            <img src={images[0]} alt={project.name} fetchPriority="high" />
           ) : (
             <>
               <span>{project.mark}</span>
@@ -482,6 +483,7 @@ function ProjectDetail({ project, close }) {
                   src={image}
                   alt={`${project.name} project image ${index + 2}`}
                   key={image}
+                  loading="lazy"
                 />
               ))}
             </div>

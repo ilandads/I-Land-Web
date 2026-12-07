@@ -575,7 +575,7 @@ export default function PublicLanding({
           <div className="footer-main grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] items-start gap-5 py-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5 xl:grid-cols-[1.35fr_.9fr_1fr_1.2fr] xl:gap-7 xl:py-6">
             <section className="footer-brand row-span-2 sm:row-span-1">
               <img
-                src="/brand-logo.png"
+                src="/brand-logo.webp"
                 alt={site.settings.companyName}
                 className="h-9 w-auto brightness-0 invert"
               />

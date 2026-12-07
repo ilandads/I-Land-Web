@@ -60,7 +60,7 @@ export default function AdminPage({ onLogout }) {
     <main className="admin-shell">
       <aside className="admin-side">
         <a href="/" className="brand">
-          <img src="/brand-logo.png" alt="I Land Advertising" />
+          <img src="/brand-logo.webp" alt="I Land Advertising" />
         </a>
         <p>CONTENT STUDIO</p>
         <nav>
@@ -440,7 +440,7 @@ function ProjectEditor({
         </label>
         <label className="wide image-picker">
           Project images{" "}
-          <small>Up to 20 images. Images are optimized automatically.</small>
+          <small>Up to 20 images. Images are resized and saved as WebP automatically.</small>
           <input type="file" accept="image/*" multiple onChange={addImages} />
         </label>
       </div>
@@ -494,7 +494,7 @@ function optimizeImage(file) {
         canvas
           .getContext("2d")
           .drawImage(image, 0, 0, canvas.width, canvas.height);
-        resolve(canvas.toDataURL("image/jpeg", 0.76));
+        resolve(canvas.toDataURL("image/webp", 0.78));
       };
       image.src = reader.result;
     };
@@ -596,7 +596,7 @@ function ServiceEditor({ onSubmit, initial = {}, title, submit: submitLabel }) {
           <input name="title" required defaultValue={initial.title || ""} />
         </label>
         <label className="image-picker">
-          Service image <small>One image. It is optimized automatically.</small>
+          Service image <small>One image. It is resized and saved as WebP automatically.</small>
           <input type="file" accept="image/*" onChange={addImage} />
         </label>
         <label className="wide">
