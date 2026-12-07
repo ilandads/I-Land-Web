@@ -23,7 +23,7 @@ export default function SiteHeader({
     <header className={`site-header fixed inset-x-0 top-0 z-50 px-4 pt-4 transition-all duration-300 sm:px-6 ${scrolled ? "pt-2" : ""}`}>
       <div className="site-header-panel relative mx-auto flex max-w-7xl items-center justify-between rounded-full border border-white/10 bg-[#061226]/80 px-4 py-3 shadow-[0_12px_48px_rgba(0,0,0,.28)] backdrop-blur-xl sm:px-6">
         <button className="flex shrink-0 items-center" type="button" onClick={() => jump("home")} aria-label={`${companyName}, home`}>
-          <img src="/brand-logo.webp" alt={companyName} className="h-11 w-auto brightness-0 invert sm:h-12" />
+          <img src="/brand-logo.webp" alt={companyName} className="h-11 w-auto sm:h-12" />
         </button>
         <nav id="primary-navigation" className={`${menu ? "flex" : "hidden"} absolute left-0 right-0 top-[calc(100%+10px)] flex-col gap-1 rounded-3xl border border-white/10 bg-[#061226]/95 p-4 shadow-2xl backdrop-blur-xl md:static md:flex md:flex-row md:items-center md:gap-1 md:border-0 md:bg-transparent md:p-0 md:shadow-none`}>
           {links.map(([label, item]) => (

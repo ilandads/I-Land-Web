@@ -577,7 +577,7 @@ export default function PublicLanding({
               <img
                 src="/brand-logo.webp"
                 alt={site.settings.companyName}
-                className="h-9 w-auto brightness-0 invert"
+                className="h-9 w-auto"
               />
               <p className="mt-2 max-w-xs text-xs leading-4 text-slate-400">
                 {site.settings.tagline}
