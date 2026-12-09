@@ -120,7 +120,7 @@ export default function PublicLanding({
           <div className="pointer-events-none absolute inset-0 -z-10 opacity-[.16] [background-image:linear-gradient(rgba(148,163,184,.2)_1px,transparent_1px),linear-gradient(90deg,rgba(148,163,184,.2)_1px,transparent_1px)] [background-size:72px_72px] [mask-image:linear-gradient(to_bottom,black,transparent_92%)]" />
           <div className="pointer-events-none absolute -right-32 top-24 -z-10 size-[34rem] rounded-full bg-blue-600/15 blur-[130px]" />
           <div className="mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[1.08fr_.92fr] lg:gap-8">
-            <div className="relative z-10 max-w-3xl animate-[rise-in_.8s_ease-out_both]">
+            <div className="relative z-10 order-2 max-w-3xl animate-[rise-in_.8s_ease-out_both] lg:order-1">
               <p className={eyebrow}>
                 <span className="size-1.5 rounded-full bg-sky-400 shadow-[0_0_14px_#38bdf8]" />{" "}
                 Creative advertising agency
@@ -152,7 +152,9 @@ export default function PublicLanding({
                 <span>Built for the real world</span>
               </div>
             </div>
-            <ProjectVideoWall projects={projects} openProject={openProject} />
+            <div className="order-1 lg:order-2">
+              <ProjectVideoWall projects={projects} openProject={openProject} />
+            </div>
           </div>
           <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-sky-300/20 to-transparent" />
         </section>
